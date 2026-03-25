@@ -1,0 +1,16 @@
+{
+  "todos": [],
+  "users": [
+    {
+      "id": "1",
+      "name": "Test",
+      "email": "test@gmail.com"
+    },
+    {
+      "id": "ab46",
+      "name": "Nastia",
+      "email": "anastasia.fill0308@gmail.com"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
